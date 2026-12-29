@@ -11,13 +11,13 @@
   "author": "Raynos <raynos2@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Raynos/function-bind.git"
+    "url": "https://github.com/ljharb/function-bind.git"
   },
   "funding": {
     "url": "https://github.com/sponsors/ljharb"
   },
   "main": "index",
-  "homepage": "https://github.com/Raynos/function-bind",
+  "homepage": "https://github.com/ljharb/function-bind",
   "contributors": [
     {
       "name": "Raynos"
@@ -28,7 +28,7 @@
     }
   ],
   "bugs": {
-    "url": "https://github.com/Raynos/function-bind/issues",
+    "url": "https://github.com/ljharb/function-bind/issues",
     "email": "raynos2@gmail.com"
   },
   "devDependencies": {

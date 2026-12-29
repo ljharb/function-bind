@@ -25,22 +25,23 @@ Function.prototype.bind = require("function-bind")
 
 ## Contributors
 
- - Raynos
+ - @Raynos
+ - @ljharb
 
 ## MIT Licenced
 
 [package-url]: https://npmjs.org/package/function-bind
-[npm-version-svg]: https://versionbadg.es/Raynos/function-bind.svg
-[deps-svg]: https://david-dm.org/Raynos/function-bind.svg
-[deps-url]: https://david-dm.org/Raynos/function-bind
-[dev-deps-svg]: https://david-dm.org/Raynos/function-bind/dev-status.svg
-[dev-deps-url]: https://david-dm.org/Raynos/function-bind#info=devDependencies
+[npm-version-svg]: https://versionbadg.es/ljharb/function-bind.svg
+[deps-svg]: https://david-dm.org/ljharb/function-bind.svg
+[deps-url]: https://david-dm.org/ljharb/function-bind
+[dev-deps-svg]: https://david-dm.org/ljharb/function-bind/dev-status.svg
+[dev-deps-url]: https://david-dm.org/ljharb/function-bind#info=devDependencies
 [npm-badge-png]: https://nodei.co/npm/function-bind.png?downloads=true&stars=true
 [license-image]: https://img.shields.io/npm/l/function-bind.svg
 [license-url]: LICENSE
 [downloads-image]: https://img.shields.io/npm/dm/function-bind.svg
 [downloads-url]: https://npm-stat.com/charts.html?package=function-bind
-[codecov-image]: https://codecov.io/gh/Raynos/function-bind/branch/main/graphs/badge.svg
-[codecov-url]: https://app.codecov.io/gh/Raynos/function-bind/
-[actions-image]: https://img.shields.io/endpoint?url=https://github-actions-badge-u3jn4tfpocch.runkit.sh/Raynos/function-bind
-[actions-url]: https://github.com/Raynos/function-bind/actions
+[codecov-image]: https://codecov.io/gh/ljharb/function-bind/branch/main/graphs/badge.svg
+[codecov-url]: https://app.codecov.io/gh/ljharb/function-bind/
+[actions-image]: https://img.shields.io/endpoint?url=https://github-actions-badge-u3jn4tfpocch.runkit.sh/ljharb/function-bind
+[actions-url]: https://github.com/ljharb/function-bind/actions
