@@ -1,6 +1,12 @@
 # function-bind <sup>[![Version Badge][npm-version-svg]][package-url]</sup>
 
 [![github actions][actions-image]][actions-url]
+[![coverage][codecov-image]][codecov-url]
+[![License][license-image]][license-url]
+[![Downloads][downloads-image]][downloads-url]
+
+[![npm badge][npm-badge-png]][package-url]
+
 <!--[![coverage][codecov-image]][codecov-url]-->
 [![dependency status][deps-svg]][deps-url]
 [![dev dependency status][dev-deps-svg]][dev-deps-url]
@@ -30,7 +36,7 @@ Function.prototype.bind = require("function-bind")
 
 ## MIT Licenced
 
-[package-url]: https://npmjs.org/package/function-bind
+[package-url]: https://npmjs.com/package/function-bind
 [npm-version-svg]: https://versionbadg.es/ljharb/function-bind.svg
 [deps-svg]: https://david-dm.org/ljharb/function-bind.svg
 [deps-url]: https://david-dm.org/ljharb/function-bind
@@ -43,5 +49,5 @@ Function.prototype.bind = require("function-bind")
 [downloads-url]: https://npm-stat.com/charts.html?package=function-bind
 [codecov-image]: https://codecov.io/gh/ljharb/function-bind/branch/main/graphs/badge.svg
 [codecov-url]: https://app.codecov.io/gh/ljharb/function-bind/
-[actions-image]: https://img.shields.io/endpoint?url=https://github-actions-badge-u3jn4tfpocch.runkit.sh/ljharb/function-bind
+[actions-image]: https://img.shields.io/github/check-runs/ljharb/function-bind/main
 [actions-url]: https://github.com/ljharb/function-bind/actions
