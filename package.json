@@ -34,8 +34,9 @@
 	"devDependencies": {
 		"@ljharb/eslint-config": "^22.2.5",
 		"auto-changelog": "^2.7.0",
-		"eslint": "^8.57.1",
+		"eslint": "^10.17.0",
 		"in-publish": "^2.0.1",
+		"jiti": "^0.0.0",
 		"npmignore": "^0.3.6",
 		"nyc": "^10.3.2",
 		"safe-publish-latest": "^3.0.0",
@@ -50,7 +51,7 @@
 		"test": "npm run tests-only",
 		"posttest": "npx npm@\">= 10.2\" audit --production",
 		"tests-only": "nyc tape 'test/**/*.js'",
-		"lint": "eslint --ext=js,mjs .",
+		"lint": "eslint .",
 		"version": "auto-changelog && git add CHANGELOG.md",
 		"postversion": "auto-changelog && git add CHANGELOG.md && git commit --no-edit --amend && git tag -f \"v$(node -e \"console.log(require('./package.json').version)\")\""
 	},
@@ -67,7 +68,8 @@
 	},
 	"publishConfig": {
 		"ignore": [
-			".github/workflows"
+			".github/workflows",
+			"eslint.config.mjs"
 		]
 	},
 	"engines": {
