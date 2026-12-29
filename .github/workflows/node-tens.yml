@@ -1,4 +1,4 @@
-name: 'Tests: node.js >= 10'
+name: 'Tests: node.js 10 - 20'
 
 on: [pull_request, push]
 
@@ -10,12 +10,12 @@ jobs:
     uses: ljharb/actions/.github/workflows/node.yml@main
     cache-mode: read
     with:
-      range: '>= 10'
+      range: '>= 10 < 20'
       type: minors
       command: npm run tests-only
 
   node:
-    name: 'node >= 10'
+    name: 'node 10 - 20'
     needs: [tests]
     runs-on: ubuntu-latest
     cache-mode: none
